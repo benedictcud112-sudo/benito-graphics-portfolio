@@ -5,7 +5,7 @@
 <path d="M0 730 Q340 600 620 790 T1200 700 V900 H0Z" fill="#bd8e36" opacity=".13"/>
 <g opacity=".22" stroke="#bd8e36" fill="none"><circle cx="970" cy="420" r="250" stroke-width="2"/><circle cx="970" cy="420" r="195" stroke-width="1"/><path d="M720 420H1200M970 170V670" stroke-width="1"/></g>
 <g transform="translate(825 190)"><path d="M0 310C-145 190 -100 65 0 0C100 65 145 190 0 310Z" fill="none" stroke="#bd8e36" stroke-width="18"/><path d="M0 250V80M-95 185L0 105 95 185" stroke="#bd8e36" stroke-width="14" fill="none"/><path d="M-130 300Q0 245 130 300" stroke="#bd8e36" stroke-width="15" fill="none"/></g><g fill="#171717"><text x="72" y="90" font-family="Arial" font-size="22" letter-spacing="8">IDENTITY STUDY</text></g>
-<g font-family="Montserrat,Arial,sans-serif" fill="#fff">
+<g font-family="Montserrat,Arial,sans-serif" fill="#171717">
 <text x="72" y="90" font-size="22" letter-spacing="8" fill="#bd8e36" font-weight="700">FAITH · COMMUNITY · SERVICE</text>
 <text x="72" y="555" font-size="82" font-weight="900" letter-spacing="-4">MATAHEKO</text>
 <text x="76" y="615" font-size="26" letter-spacing="4" fill="#bd8e36" font-weight="700">SEVENTH-DAY ADVENTIST CHURCH</text>
