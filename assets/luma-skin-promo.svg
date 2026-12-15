@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#251b3c"/><stop offset="1" stop-color="#10131d"/></linearGradient><radialGradient id="glow"><stop stop-color="#d7b7ff" stop-opacity=".65"/><stop offset="1" stop-color="#d7b7ff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/><circle cx="1000" cy="170" r="380" fill="url(#glow)"/>
+<path d="M0 730 Q340 600 620 790 T1200 700 V900 H0Z" fill="#d7b7ff" opacity=".13"/>
+<g opacity=".22" stroke="#d7b7ff" fill="none"><circle cx="970" cy="420" r="250" stroke-width="2"/><circle cx="970" cy="420" r="195" stroke-width="1"/><path d="M720 420H1200M970 170V670" stroke-width="1"/></g>
+<g transform="translate(850 205)" fill="none" stroke="#d7b7ff" stroke-width="12"><path d="M0 250C-170 145 -110 10 0 0C110 10 170 145 0 250Z"/><path d="M0 250C-90 135 -60 45 0 0M0 250C90 135 60 45 0 0M-160 170H160"/></g>
+<g font-family="Montserrat,Arial,sans-serif" fill="#fff">
+<text x="72" y="90" font-size="22" letter-spacing="8" fill="#d7b7ff" font-weight="700">LUMA SKIN STUDIO · BEAUTY CAMPAIGN</text>
+<text x="72" y="555" font-size="82" font-weight="900" letter-spacing="-4">GLOW</text>
+<text x="76" y="615" font-size="26" letter-spacing="4" fill="#d7b7ff" font-weight="700">RENEWAL</text>
+<path d="M76 675H460" stroke="#d7b7ff" stroke-width="5"/>
+<text x="76" y="735" font-size="18" letter-spacing="5" fill="#d9dce3">BENITO GRAPHICS  /  VISUAL DESIGN</text>
+</g><rect x="28" y="28" width="1144" height="844" rx="10" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2"/>
+</svg>
